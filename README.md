@@ -7,6 +7,7 @@ This repository hosts the project website for:
 Links:
 
 - Website: https://spreadsheet-rl.github.io/
+- OpenReview: https://openreview.net/forum?id=XXce8BsDpV
 - arXiv: https://arxiv.org/abs/2605.22642
 - Code: https://github.com/Spreadsheet-RL/Spreadsheet-RL
 - Dataset: https://huggingface.co/datasets/Spreadsheet-RL/Spreadsheet-RL
